@@ -91,6 +91,8 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <div id="menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 flex-col items-center space-y-4 py-6 md:static md:w-auto md:bg-transparent md:border-none md:flex md:flex-row md:space-y-0 md:space-x-6 md:py-0 shadow-xl md:shadow-none">
             <a href="index.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Home</a>
             <a href="quem-somos.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Quem Somos</a>
+            <a href="demandante.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Demandante</a>
+            <a href="acoes.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Ações</a>
             <a href="personas.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Equipe</a>
             <a href="contato.php" class="text-blue-500 font-semibold hover:text-blue-400 transition">Contato</a>
         </div>
