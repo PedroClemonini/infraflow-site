@@ -12,12 +12,12 @@
         <a href="index.php" class="flex items-center">
             <img src="public/logo.png" alt="Logo InfraFlow" class="h-10 md:h-12 w-auto object-contain">
         </a>
-        <button id="menu-btn" class="block md:hidden text-blue-500 focus:outline-none">
+        <button id="menu-btn" class="block lg:hidden text-blue-500 focus:outline-none">
             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
             </svg>
         </button>
-        <div id="menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 flex-col items-center space-y-4 py-6 md:static md:w-auto md:bg-transparent md:border-none md:flex md:flex-row md:space-y-0 md:space-x-6 md:py-0 shadow-xl md:shadow-none">
+        <div id="menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 flex-col items-center space-y-4 py-6 lg:static lg:w-auto lg:bg-transparent lg:border-none lg:flex lg:flex-row lg:space-y-0 lg:space-x-6 lg:py-0 shadow-xl lg:shadow-none">
             <a href="index.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Home</a>
             <a href="quem-somos.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Quem Somos</a>
             <a href="demandante.php" class="text-blue-500 font-semibold hover:text-blue-400 transition">Demandante</a>
@@ -42,18 +42,18 @@
                 <h2 class="text-3xl font-bold text-white mb-1">Prof. Cristiano Pessoa</h2>
                 <p class="text-blue-400 font-mono text-sm mb-5">IFSP Campus Guarulhos · Laboratório Oficinas 4.0</p>
 
-                <!-- TODO: completar com dados do Lattes (formação, área de atuação, resumo) -->
                 <p class="text-slate-400 leading-relaxed mb-6">
-                    Professor do IFSP Campus Guarulhos e integrante do Laboratório Oficinas 4.0.
-                    <span class="text-slate-500 italic">[Resumo da trajetória acadêmica e profissional — completar a partir do Lattes.]</span>
+                    Docente da área de Tecnologia da Informação no IFSP desde 2009 e mestre em Engenharia Biomédica pela Universidade Mogi das Cruzes (2018). Especialista em soluções de redes, infraestrutura de TI e computação em nuvem, é instrutor certificado Cisco CCNA, Red Hat Academy, AWS Academy e Huawei ICT Academy.
                 </p>
 
-                <div class="flex flex-wrap justify-center md:justify-start gap-2 mb-6">
-                    <!-- TODO: ajustar as áreas conforme o Lattes -->
-                    <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blue-500/15 text-blue-300 border border-blue-500/30">Área de atuação 1</span>
-                    <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blue-500/15 text-blue-300 border border-blue-500/30">Área de atuação 2</span>
-                    <span class="text-xs font-semibold px-3 py-1 rounded-full bg-blue-500/15 text-blue-300 border border-blue-500/30">Área de atuação 3</span>
-                </div>
+                <h3 class="text-sm font-semibold text-white uppercase tracking-wider mb-3">Trajetória</h3>
+                <ul class="text-left text-sm text-slate-400 space-y-2 list-disc pl-5 marker:text-blue-500 mb-8">
+                    <li>Responsável pelo ASC (Academic Support Center) da Cisco Networking Academy para São Paulo, Paraná, Santa Catarina e Rio Grande do Sul.</li>
+                    <li>Membro fundador do GT Academias IFSP, que fomenta cursos de certificação para alunos de TI e a participação em programas de inovação de grandes empresas do setor.</li>
+                    <li>Diretor Adjunto Educacional do Campus Boituva do IFSP (mar/2017 a mai/2018).</li>
+                    <li>Coordenador do curso de Análise e Desenvolvimento de Sistemas do Campus Guarulhos (2017–2018).</li>
+                    <li>Presidente da Comissão Permanente de Pessoal Docente (CPPD) do IFSP em 2016.</li>
+                </ul>
 
                 <a href="https://busca-cv-lattes.cnpq.br/curriculo/8209790640979327" target="_blank" rel="noopener" class="inline-flex items-center gap-2 bg-blue-600 hover:bg-blue-500 text-white font-semibold px-5 py-2.5 rounded-lg transition">
                     Currículo Lattes

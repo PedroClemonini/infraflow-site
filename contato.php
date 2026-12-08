@@ -74,6 +74,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Contato - InfraFlow</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
@@ -83,12 +84,12 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         <a href="index.php" class="flex items-center">
             <img src="public/logo.png" alt="Logo InfraFlow" class="h-10 md:h-12 w-auto object-contain">
         </a>
-        <button id="menu-btn" class="block md:hidden text-blue-500 focus:outline-none">
+        <button id="menu-btn" class="block lg:hidden text-blue-500 focus:outline-none">
             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
             </svg>
         </button>
-        <div id="menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 flex-col items-center space-y-4 py-6 md:static md:w-auto md:bg-transparent md:border-none md:flex md:flex-row md:space-y-0 md:space-x-6 md:py-0 shadow-xl md:shadow-none">
+        <div id="menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 flex-col items-center space-y-4 py-6 lg:static lg:w-auto lg:bg-transparent lg:border-none lg:flex lg:flex-row lg:space-y-0 lg:space-x-6 lg:py-0 shadow-xl lg:shadow-none">
             <a href="index.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Home</a>
             <a href="quem-somos.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Quem Somos</a>
             <a href="demandante.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Demandante</a>
@@ -98,9 +99,10 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         </div>
     </nav>
 
-    <div class="max-w-2xl mx-auto mt-12 mb-20 bg-slate-800 p-8 md:p-10 rounded-2xl shadow-2xl border border-slate-700 border-t-4 border-t-blue-500 mx-6 md:mx-auto">
+    <div class="px-4 sm:px-6">
+    <div class="max-w-2xl mx-auto mt-8 sm:mt-12 mb-16 sm:mb-20 bg-slate-800 p-6 sm:p-8 md:p-10 rounded-2xl shadow-2xl border border-slate-700 border-t-4 border-t-blue-500">
         <div class="text-center mb-8">
-            <h2 class="text-3xl font-extrabold text-white mb-2">Iniciar Protocolo de Contato</h2>
+            <h2 class="text-2xl sm:text-3xl font-extrabold text-white mb-2">Iniciar Protocolo de Contato</h2>
             <p class="text-slate-400">Descreva seu cenário atual de infraestrutura ou dúvida técnica.</p>
         </div>
         
@@ -136,6 +138,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
                 Submeter Solicitação
             </button>
         </form>
+    </div>
     </div>
 
     <script>

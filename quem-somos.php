@@ -2,6 +2,7 @@
 <html lang="pt-br">
 <head>
     <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Quem Somos - InfraFlow</title>
     <script src="https://cdn.tailwindcss.com"></script>
 </head>
@@ -11,12 +12,12 @@
         <a href="index.php" class="flex items-center">
             <img src="public/logo.png" alt="Logo InfraFlow" class="h-10 md:h-12 w-auto object-contain">
         </a>
-        <button id="menu-btn" class="block md:hidden text-blue-500 focus:outline-none">
+        <button id="menu-btn" class="block lg:hidden text-blue-500 focus:outline-none">
             <svg class="w-8 h-8" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
             </svg>
         </button>
-        <div id="menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 flex-col items-center space-y-4 py-6 md:static md:w-auto md:bg-transparent md:border-none md:flex md:flex-row md:space-y-0 md:space-x-6 md:py-0 shadow-xl md:shadow-none">
+        <div id="menu" class="hidden absolute top-full left-0 w-full bg-slate-900 border-b border-slate-800 flex-col items-center space-y-4 py-6 lg:static lg:w-auto lg:bg-transparent lg:border-none lg:flex lg:flex-row lg:space-y-0 lg:space-x-6 lg:py-0 shadow-xl lg:shadow-none">
             <a href="index.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Home</a>
             <a href="quem-somos.php" class="text-blue-500 font-semibold hover:text-blue-400 transition">Quem Somos</a>
             <a href="demandante.php" class="text-slate-300 font-medium hover:text-blue-400 transition">Demandante</a>
@@ -26,10 +27,10 @@
         </div>
     </nav>
 
-    <section class="max-w-4xl mx-auto py-16 px-6">
-        <h1 class="text-4xl font-extrabold text-white mb-8 border-b-4 border-blue-500 pb-2 inline-block">Nossa História</h1>
+    <section class="max-w-4xl mx-auto py-12 sm:py-16 px-4 sm:px-6">
+        <h1 class="text-3xl sm:text-4xl font-extrabold text-white mb-8 border-b-4 border-blue-500 pb-2 inline-block">Nossa História</h1>
         
-        <div class="prose prose-lg prose-invert text-slate-400 space-y-6">
+        <div class="text-slate-400 text-base sm:text-lg leading-relaxed space-y-6">
             <p>
                 A <strong class="text-white">InfraFlow</strong> nasceu no seio do Laboratório Oficinas 4.0 do IFSP Campus Guarulhos. Mais do que uma aspiração empresarial, somos um trabalho de extensão acadêmica com um propósito claro: combater a desorganização que afeta as infraestruturas de TI modernas e implementar uma cultura de governança tecnológica rigorosa.
             </p>
@@ -41,13 +42,13 @@
             </p>
         </div>
 
-        <h2 class="text-3xl font-bold text-white mt-16 mb-8">Nossas Ações de Extensão</h2>
-        <p class="text-lg text-slate-300 mb-10 border-l-4 border-blue-500 pl-6 bg-slate-800 p-6 rounded-r-lg shadow-md">
+        <h2 class="text-2xl sm:text-3xl font-bold text-white mt-12 sm:mt-16 mb-6 sm:mb-8">Nossas Ações de Extensão</h2>
+        <p class="text-base sm:text-lg text-slate-300 mb-8 sm:mb-10 border-l-4 border-blue-500 bg-slate-800 p-5 sm:p-6 rounded-r-lg shadow-md">
             <strong class="text-white">Como ajudamos:</strong> Utilizamos o nosso domínio em infraestrutura como código (IaC) para remover as barreiras tecnológicas de pequenas e médias empresas, garantindo que a estabilidade de nível corporativo seja acessível e compreensível.
         </p>
 
-        <div class="grid md:grid-cols-2 gap-8">
-            <div class="bg-slate-800 p-8 rounded-xl border border-slate-700 shadow-lg hover:border-blue-500 transition duration-300">
+        <div class="grid md:grid-cols-2 gap-6 md:gap-8">
+            <div class="bg-slate-800 p-6 sm:p-8 rounded-xl border border-slate-700 shadow-lg hover:border-blue-500 transition duration-300">
                 <div class="flex items-center gap-3 mb-4">
                     <div class="bg-blue-500/20 p-3 rounded-lg text-blue-500">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z"></path></svg>
@@ -57,7 +58,7 @@
                 <p class="text-slate-400">Analisamos a atual desorganização do seu ambiente de TI e entregamos um mapa claro de arquitetura, focando na resolução sistemática de problemas e na redução de falhas humanas.</p>
             </div>
             
-            <div class="bg-slate-800 p-8 rounded-xl border border-slate-700 shadow-lg hover:border-blue-500 transition duration-300">
+            <div class="bg-slate-800 p-6 sm:p-8 rounded-xl border border-slate-700 shadow-lg hover:border-blue-500 transition duration-300">
                 <div class="flex items-center gap-3 mb-4">
                     <div class="bg-blue-500/20 p-3 rounded-lg text-blue-500">
                         <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19.428 15.428a2 2 0 00-1.022-.547l-2.387-.477a6 6 0 00-3.86.517l-.318.158a6 6 0 01-3.86.517L6.05 15.21a2 2 0 00-1.806.547M8 4h8l-1 1v5.172a2 2 0 00.586 1.414l5 5c1.26 1.26.367 3.414-1.415 3.414H4.828c-1.782 0-2.674-2.154-1.414-3.414l5-5A2 2 0 009 10.172V5L8 4z"></path></svg>
