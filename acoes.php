@@ -280,12 +280,12 @@
                 </li>
 
                 <li class="pl-8 relative">
-                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-slate-600 ring-4 ring-slate-950"></span>
+                    <span class="absolute -left-[9px] top-1.5 w-4 h-4 rounded-full bg-amber-500 ring-4 ring-slate-950"></span>
                     <div class="flex flex-wrap items-center gap-3 mb-2">
                         <h3 class="text-lg font-bold text-white">Uso pelos estudantes</h3>
-                        <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-slate-600/30 text-slate-300">Planejado</span>
+                        <span class="text-xs font-semibold px-2.5 py-0.5 rounded-full bg-amber-500/15 text-amber-300">Em fase de testes</span>
                     </div>
-                    <p class="text-slate-400">[Ex.: cadastro dos primeiros estudantes, oficina de uso da plataforma e coleta de feedback.]</p>
+                    <p class="text-slate-400">Plataforma em testes no laboratório, validando a criação e o acesso às máquinas antes da liberação para os estudantes.</p>
                 </li>
             </ol>
         </div>
